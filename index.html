@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kim Su-hong 김수홍 — Portfolio for Vietnam | Production Management, Sales, Sports Marketing">
+    <title>Kim Su-hong | Portfolio 포트폴리오</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lang-ko">
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">KSH</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about"      class="nav-link" data-ko="소개"   data-en="About">소개</a></li>
+                <li><a href="#skills"     class="nav-link" data-ko="역량"   data-en="Skills">역량</a></li>
+                <li><a href="#experience" class="nav-link" data-ko="경력"   data-en="Experience">경력</a></li>
+                <li><a href="#education"  class="nav-link" data-ko="학력"   data-en="Education">학력</a></li>
+                <li><a href="#contact"    class="nav-link" data-ko="연락처" data-en="Contact">연락처</a></li>
+            </ul>
+            <button id="lang-toggle" class="lang-toggle" aria-label="Language toggle">
+                <span class="lt-flag">🇰🇷</span><span class="lt-code">KR</span>
+                <span class="lt-sep">|</span>
+                <span class="lt-flag">🇬🇧</span><span class="lt-code">EN</span>
+            </button>
+            <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="hero-geo hero-geo-1"></div>
+            <div class="hero-geo hero-geo-2"></div>
+            <div class="hero-geo hero-geo-3"></div>
+        </div>
+        <div class="container hero-container">
+            <!-- Photo -->
+            <div class="hero-photo-wrap anim-left">
+                <div class="photo-ring">
+                    <div class="photo-inner">
+                        <!-- =====================================================
+                             📸 사진 넣는 방법:
+                             1. 사진 파일을 이 html 파일과 같은 폴더에 복사
+                             2. 파일명을 profile.jpg 로 변경
+                             3. 아래 img 태그의 주석을 해제하고 placeholder div 삭제
+                             ===================================================== -->
+
+                        <!-- ✅ 사진이 준비되면 아래 img 태그 주석을 해제하세요 -->
+                        <!-- <img src="profile.jpg" alt="김수홍 Kim Su-hong" class="profile-photo"> -->
+
+                        <!-- ❌ 사진이 없을 때 표시되는 기본 화면 (사진 넣으면 이 부분 삭제) -->
+                        <div class="photo-placeholder">
+                            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="40" cy="28" r="16" fill="rgba(255,255,255,0.25)"/>
+                                <ellipse cx="40" cy="68" rx="26" ry="16" fill="rgba(255,255,255,0.15)"/>
+                            </svg>
+                            <p class="photo-hint" data-ko="사진을 여기에 넣어주세요" data-en="Insert your photo here">사진을 여기에 넣어주세요</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span data-ko="베트남 취업 준비 중" data-en="Available for Vietnam">베트남 취업 준비 중</span>
+                </div>
+            </div>
+
+            <!-- Text -->
+            <div class="hero-text anim-right">
+                <p class="hero-greeting" data-ko="안녕하세요, 저는" data-en="Hello, I'm">안녕하세요, 저는</p>
+                <h1 class="hero-name">
+                    Kim Su-hong
+                    <span class="hero-name-kr">김수홍</span>
+                </h1>
+                <div class="hero-role">
+                    <span class="role-prefix" data-ko="목표 직무:" data-en="I am a">목표 직무:</span>
+                    <span id="typing-text" class="typing-text" aria-live="polite"></span>
+                    <span class="typing-cursor" aria-hidden="true">|</span>
+                </div>
+                <blockquote class="hero-slogan">
+                    "From the Field to the Office —
+                    <em>Action-Driven Professional</em>"
+                </blockquote>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary" data-ko="📩 연락하기" data-en="📩 Contact Me">📩 연락하기</a>
+                    <a href="#about"   class="btn btn-ghost"   data-ko="👤 더 알아보기" data-en="👤 About Me">👤 더 알아보기</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint" aria-hidden="true">
+            <span data-ko="스크롤" data-en="Scroll">스크롤</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="section bg-white">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="section-label" data-ko="나에 대해" data-en="About Me">나에 대해</span>
+                <h2 data-ko="저를 소개합니다" data-en="Who I Am">저를 소개합니다</h2>
+                <div class="head-line"></div>
+            </header>
+
+            <div class="about-layout">
+                <p class="about-body reveal"
+                   data-ko="유아체육부터 입시체육, 학교 강사까지 4년간 '사람을 이끄는 일'을 해왔습니다. 인력사무소 현장직으로 제조 환경을 몸소 체험하고, 스포츠산업경영으로 석사 논문을 완성하며 분석적 사고를 키웠습니다. 지금은 K-Move 베트남 생산관리 교육을 통해 새로운 커리어를 개척 중입니다. 직접적인 직무 경험은 없지만, 현장에서 쌓은 실행력과 학문적 기반이 저의 가장 큰 강점입니다."
+                   data-en="For 4 years, I led and educated students across youth, entrance-exam, and school physical education programs. I gained firsthand manufacturing experience through labor agency fieldwork, and built analytical skills through my master's thesis in Sports Industry Management. Now, through K-Move Vietnam Production Management Training, I am carving a new career path. While I may lack direct industry experience, my hands-on execution skills and academic foundation are my greatest assets.">
+                    유아체육부터 입시체육, 학교 강사까지 4년간 '사람을 이끄는 일'을 해왔습니다. 인력사무소 현장직으로 제조 환경을 몸소 체험하고, 스포츠산업경영으로 석사 논문을 완성하며 분석적 사고를 키웠습니다. 지금은 K-Move 베트남 생산관리 교육을 통해 새로운 커리어를 개척 중입니다. 직접적인 직무 경험은 없지만, 현장에서 쌓은 실행력과 학문적 기반이 저의 가장 큰 강점입니다.
+                </p>
+
+                <div class="about-cards">
+                    <div class="about-card reveal">
+                        <div class="card-icon-wrap" style="--c:#D4AF37">🏋️</div>
+                        <h3 data-ko="운동선수 마인드" data-en="Athlete Mindset">운동선수 마인드</h3>
+                        <p data-ko="체육 전공자의 끈기, 체력, 그리고 어떤 환경에서도 포기하지 않는 성실함" data-en="The perseverance, physical endurance, and relentless commitment of an athlete in any environment">체육 전공자의 끈기, 체력, 그리고 어떤 환경에서도 포기하지 않는 성실함</p>
+                    </div>
+                    <div class="about-card reveal">
+                        <div class="card-icon-wrap" style="--c:#C0392B">📊</div>
+                        <h3 data-ko="학문적 기반" data-en="Academic Foundation">학문적 기반</h3>
+                        <p data-ko="스포츠산업경영 석사 논문 완성 — 데이터 분석과 비즈니스적 사고력" data-en="Completed master's thesis in Sports Industry Management — data analysis & business thinking">스포츠산업경영 석사 논문 완성 — 데이터 분석과 비즈니스적 사고력</p>
+                    </div>
+                    <div class="about-card reveal">
+                        <div class="card-icon-wrap" style="--c:#0D1B3E">🌏</div>
+                        <h3 data-ko="글로벌 도전자" data-en="Global Challenger">글로벌 도전자</h3>
+                        <p data-ko="베트남 취업을 목표로 현지 언어와 생산관리를 배우는 적극적 실행력" data-en="Actively learning Vietnamese and production management to pursue a career in Vietnam">베트남 취업을 목표로 현지 언어와 생산관리를 배우는 적극적 실행력</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" class="section bg-dark">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="section-label light" data-ko="역량" data-en="Skills">역량</span>
+                <h2 class="light" data-ko="보유 스킬 & 언어" data-en="Skills & Languages">보유 스킬 & 언어</h2>
+                <div class="head-line gold"></div>
+            </header>
+
+            <div class="skills-grid">
+                <!-- Language Bars -->
+                <div class="skills-block reveal">
+                    <h3 class="block-title light" data-ko="언어 능력" data-en="Languages">언어 능력</h3>
+                    <div class="lang-bars">
+                        <div class="lang-row">
+                            <div class="lang-info">
+                                <span class="lang-flag">🇰🇷</span>
+                                <span class="lang-name light" data-ko="한국어" data-en="Korean">한국어</span>
+                                <span class="lang-level" data-ko="모국어" data-en="Native">모국어</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" data-w="100"></div></div>
+                        </div>
+                        <div class="lang-row">
+                            <div class="lang-info">
+                                <span class="lang-flag">🇬🇧</span>
+                                <span class="lang-name light" data-ko="영어" data-en="English">영어</span>
+                                <span class="lang-level" data-ko="일상회화" data-en="Conversational">일상회화</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" data-w="60"></div></div>
+                        </div>
+                        <div class="lang-row">
+                            <div class="lang-info">
+                                <span class="lang-flag">🇻🇳</span>
+                                <span class="lang-name light" data-ko="베트남어" data-en="Vietnamese">베트남어</span>
+                                <span class="lang-level" data-ko="일상회화" data-en="Conversational">일상회화</span>
+                            </div>
+                            <div class="bar-track"><div class="bar-fill" data-w="50"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Competency List -->
+                <div class="skills-block reveal">
+                    <h3 class="block-title light" data-ko="핵심 역량" data-en="Core Competencies">핵심 역량</h3>
+                    <ul class="comp-list">
+                        <li class="comp-item">
+                            <span class="comp-ico">🎯</span>
+                            <div>
+                                <strong data-ko="팀 리더십" data-en="Team Leadership">팀 리더십</strong>
+                                <span data-ko="4년간 다수 학생 지도 및 관리" data-en="4 years managing and leading diverse student groups">4년간 다수 학생 지도 및 관리</span>
+                            </div>
+                        </li>
+                        <li class="comp-item">
+                            <span class="comp-ico">🔧</span>
+                            <div>
+                                <strong data-ko="현장 실무 이해" data-en="Field Operations Know-how">현장 실무 이해</strong>
+                                <span data-ko="제조·물류 현장 직접 체험" data-en="Hands-on manufacturing & logistics experience">제조·물류 현장 직접 체험</span>
+                            </div>
+                        </li>
+                        <li class="comp-item">
+                            <span class="comp-ico">📈</span>
+                            <div>
+                                <strong data-ko="생산관리 학습 중" data-en="Production Management (Learning)">생산관리 학습 중</strong>
+                                <span data-ko="K-Move 베트남 생산관리 교육 이수" data-en="K-Move Vietnam Production Management Training">K-Move 베트남 생산관리 교육 이수</span>
+                            </div>
+                        </li>
+                        <li class="comp-item">
+                            <span class="comp-ico">📝</span>
+                            <div>
+                                <strong data-ko="리서치 & 분석" data-en="Research & Analysis">리서치 & 분석</strong>
+                                <span data-ko="스포츠산업경영 석사 논문 집필" data-en="Master's thesis in Sports Industry Management">스포츠산업경영 석사 논문 집필</span>
+                            </div>
+                        </li>
+                        <li class="comp-item">
+                            <span class="comp-ico">💪</span>
+                            <div>
+                                <strong data-ko="체력 & 성실함" data-en="Endurance & Commitment">체력 & 성실함</strong>
+                                <span data-ko="어떤 환경에서도 지속 가능한 퍼포먼스" data-en="Sustained performance across demanding environments">어떤 환경에서도 지속 가능한 퍼포먼스</span>
+                            </div>
+                        </li>
+                        <li class="comp-item">
+                            <span class="comp-ico">🤝</span>
+                            <div>
+                                <strong data-ko="커뮤니케이션" data-en="Communication">커뮤니케이션</strong>
+                                <span data-ko="유아부터 성인까지 다양한 연령층과 소통" data-en="Experience communicating across all age groups">유아부터 성인까지 다양한 연령층과 소통</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section id="experience" class="section bg-white">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="section-label" data-ko="경력" data-en="Experience">경력</span>
+                <h2 data-ko="경력 타임라인" data-en="Work Timeline">경력 타임라인</h2>
+                <div class="head-line"></div>
+            </header>
+
+            <div class="timeline">
+                <!-- Item 1 -->
+                <div class="tl-item reveal">
+                    <div class="tl-dot dot-gold"></div>
+                    <div class="tl-period">2024 — <span data-ko="현재" data-en="Present">현재</span></div>
+                    <div class="tl-card">
+                        <span class="tl-tag tag-gold" data-ko="교육 이수 중" data-en="Training">교육 이수 중</span>
+                        <h3 data-ko="K-Move 베트남 생산관리 교육" data-en="K-Move Vietnam Production Management Training">K-Move 베트남 생산관리 교육</h3>
+                        <p class="tl-org" data-ko="K-Move 해외취업 프로그램" data-en="K-Move Overseas Employment Program">K-Move 해외취업 프로그램</p>
+                        <ul class="tl-bullets">
+                            <li data-ko="베트남 제조업 생산관리 프로세스 학습" data-en="Learning Vietnam manufacturing production management processes">베트남 제조업 생산관리 프로세스 학습</li>
+                            <li data-ko="현지 언어 및 문화 적응 역량 강화" data-en="Strengthening local language and cultural adaptation skills">현지 언어 및 문화 적응 역량 강화</li>
+                            <li data-ko="베트남 취업 네트워크 및 정보 구축" data-en="Building Vietnam employment network and market knowledge">베트남 취업 네트워크 및 정보 구축</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="tl-item reveal">
+                    <div class="tl-dot dot-red"></div>
+                    <div class="tl-period" data-ko="현장 경험" data-en="Field Experience">현장 경험</div>
+                    <div class="tl-card">
+                        <span class="tl-tag tag-red" data-ko="실무 경험" data-en="Field Work">실무 경험</span>
+                        <h3 data-ko="인력사무소 현장직 근무" data-en="Manufacturing Field Worker">인력사무소 현장직 근무</h3>
+                        <p class="tl-org" data-ko="인력사무소 파견 근무" data-en="Labor Agency Dispatch">인력사무소 파견 근무</p>
+                        <ul class="tl-bullets">
+                            <li data-ko="제조·물류 현장 실무 환경 직접 체험" data-en="Firsthand experience in manufacturing and logistics work environments">제조·물류 현장 실무 환경 직접 체험</li>
+                            <li data-ko="빠른 환경 적응력 및 체력적 지구력 입증" data-en="Demonstrated rapid adaptability and physical endurance">빠른 환경 적응력 및 체력적 지구력 입증</li>
+                            <li data-ko="현장 팀원 간 협업 및 소통" data-en="Teamwork and on-site communication with field crews">현장 팀원 간 협업 및 소통</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="tl-item reveal">
+                    <div class="tl-dot dot-navy"></div>
+                    <div class="tl-period">2019 — 2023</div>
+                    <div class="tl-card">
+                        <span class="tl-tag tag-navy" data-ko="교육·강사" data-en="Instructor">교육·강사</span>
+                        <h3 data-ko="체육 강사 (유아·입시·학교)" data-en="Physical Education Instructor">체육 강사 (유아·입시·학교)</h3>
+                        <p class="tl-org" data-ko="유아체육 / 입시체육 / 학교체육 기관 (4년)" data-en="Youth / Exam-prep / School PE Institutions (4 years)">유아체육 / 입시체육 / 학교체육 기관 (4년)</p>
+                        <ul class="tl-bullets">
+                            <li data-ko="다양한 연령층 체육 교육 프로그램 기획 및 실행" data-en="Planned and executed PE programs for diverse age groups">다양한 연령층 체육 교육 프로그램 기획 및 실행</li>
+                            <li data-ko="다수 인원 동시 관리 — 리더십과 현장 대응력 강화" data-en="Managed large groups simultaneously — built leadership and responsiveness">다수 인원 동시 관리 — 리더십과 현장 대응력 강화</li>
+                            <li data-ko="학부모 및 기관과의 커뮤니케이션 및 관계 관리" data-en="Communication and relationship management with parents and institutions">학부모 및 기관과의 커뮤니케이션 및 관계 관리</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section id="education" class="section bg-dark">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="section-label light" data-ko="학력 & 자격" data-en="Education & Certs">학력 & 자격</span>
+                <h2 class="light" data-ko="학력 및 자격증" data-en="Education & Certifications">학력 및 자격증</h2>
+                <div class="head-line gold"></div>
+            </header>
+
+            <div class="edu-grid">
+                <div class="edu-card reveal">
+                    <div class="edu-ico">🎓</div>
+                    <span class="edu-label light" data-ko="대학교" data-en="University">대학교</span>
+                    <h3 class="light" data-ko="중앙대학교" data-en="Chung-Ang University">중앙대학교</h3>
+                    <p data-ko="스포츠산업경영학과 졸업" data-en="B.A. in Sports Industry Management">스포츠산업경영학과 졸업</p>
+                </div>
+                <div class="edu-card reveal">
+                    <div class="edu-ico">📄</div>
+                    <span class="edu-label light" data-ko="석사 논문" data-en="Master's Thesis">석사 논문</span>
+                    <h3 class="light" data-ko="스포츠산업경영학" data-en="Sports Industry Management">스포츠산업경영학</h3>
+                    <p data-ko="「유튜브 시청자의 기대가치 충족이 참여의도에 미치는 영향」" data-en="「The Effect of YouTube Viewers' Expected Value Fulfillment on Participation Intention」">「유튜브 시청자의 기대가치 충족이 참여의도에 미치는 영향」</p>
+                </div>
+                <div class="edu-card reveal">
+                    <div class="edu-ico">🏅</div>
+                    <span class="edu-label light" data-ko="국가공인 자격증" data-en="National Certificate">국가공인 자격증</span>
+                    <h3 class="light" data-ko="생활체육지도자" data-en="Sports Instructor License">생활체육지도자</h3>
+                    <p data-ko="보디빌딩 전문 (국가공인)" data-en="Bodybuilding Specialist (Nationally Certified)">보디빌딩 전문 (국가공인)</p>
+                </div>
+                <div class="edu-card reveal">
+                    <div class="edu-ico">✈️</div>
+                    <span class="edu-label light" data-ko="이수 중" data-en="Ongoing">이수 중</span>
+                    <h3 class="light" data-ko="K-Move 베트남 과정" data-en="K-Move Vietnam Program">K-Move 베트남 과정</h3>
+                    <p data-ko="베트남 생산관리 전문 교육" data-en="Vietnam Production Management Training">베트남 생산관리 전문 교육</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="section bg-white">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="section-label" data-ko="연락처" data-en="Contact">연락처</span>
+                <h2 data-ko="함께 일해요" data-en="Let's Work Together">함께 일해요</h2>
+                <div class="head-line"></div>
+                <p class="section-sub reveal" data-ko="채용 문의 또는 협업 제안은 아래를 통해 주세요." data-en="For recruitment inquiries or collaboration proposals, reach out below.">채용 문의 또는 협업 제안은 아래를 통해 주세요.</p>
+            </header>
+
+            <div class="contact-grid">
+                <!-- Info -->
+                <div class="contact-info reveal">
+                    <a href="mailto:tnghd262626@naver.com" class="c-item">
+                        <div class="c-ico" style="--cc:#C0392B">📧</div>
+                        <div class="c-detail">
+                            <span class="c-label" data-ko="이메일" data-en="Email">이메일</span>
+                            <span class="c-val">tnghd262626@naver.com</span>
+                        </div>
+                    </a>
+                    <a href="tel:+821072723856" class="c-item">
+                        <div class="c-ico" style="--cc:#0D1B3E">📱</div>
+                        <div class="c-detail">
+                            <span class="c-label" data-ko="전화" data-en="Phone">전화</span>
+                            <span class="c-val">010-7272-3856</span>
+                        </div>
+                    </a>
+                    <a href="https://www.instagram.com/kimtnghd" target="_blank" rel="noopener" class="c-item">
+                        <div class="c-ico" style="--cc:#D4AF37">📸</div>
+                        <div class="c-detail">
+                            <span class="c-label">Instagram</span>
+                            <span class="c-val">@kimtnghd</span>
+                        </div>
+                    </a>
+                    <div class="c-item no-link">
+                        <div class="c-ico" style="--cc:#C0392B">🇻🇳</div>
+                        <div class="c-detail">
+                            <span class="c-label" data-ko="목표 지역" data-en="Target Location">목표 지역</span>
+                            <span class="c-val" data-ko="베트남 (취업 준비 중)" data-en="Vietnam (Actively Job Seeking)">베트남 (취업 준비 중)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <form class="contact-form reveal" id="contact-form" novalidate>
+                    <div class="f-group">
+                        <input type="text"  id="f-name"    placeholder=" " required autocomplete="name">
+                        <label for="f-name"    data-ko="이름 *"    data-en="Name *">이름 *</label>
+                    </div>
+                    <div class="f-group">
+                        <input type="email" id="f-email"   placeholder=" " required autocomplete="email">
+                        <label for="f-email"   data-ko="이메일 *"  data-en="Email *">이메일 *</label>
+                    </div>
+                    <div class="f-group">
+                        <input type="text"  id="f-company" placeholder=" " autocomplete="organization">
+                        <label for="f-company" data-ko="회사명 (선택)" data-en="Company (optional)">회사명 (선택)</label>
+                    </div>
+                    <div class="f-group">
+                        <textarea id="f-msg" placeholder=" " rows="5" required></textarea>
+                        <label for="f-msg" data-ko="메시지 *" data-en="Message *">메시지 *</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+                        <span data-ko="📩 메시지 보내기" data-en="📩 Send Message">📩 메시지 보내기</span>
+                    </button>
+                    <p class="form-notice" id="form-notice" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="footer-logo">KSH</span>
+            <p data-ko="© 2024 김수홍 · 베트남 취업용 포트폴리오" data-en="© 2024 Kim Su-hong · Portfolio for Vietnam">© 2024 김수홍 · 베트남 취업용 포트폴리오</p>
+            <a href="#hero" class="back-top" aria-label="Back to top">↑</a>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
